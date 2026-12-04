@@ -1,8 +1,8 @@
-Submission Header:Problem 5 – Autonomous Portfolio Management System  
-Candidate Name: Kumpati Nikhitha
-Institution & Roll Identifier: [College of Engineering,Guindy | 2023103628]  
-GitHub Repository Link: [URL]  
-Target Commit Hash: [Exact 7-to-40 character SHA]
+**Submission Header:** Problem 5 – Autonomous Portfolio Management System  
+**Candidate Name:** Kumpati Nikhitha  
+**Institution & Roll Identifier:** College of Engineering, Guindy | 2023103628  
+**GitHub Repository Link:** https://github.com/nikhitha-kumpati/yubi-p5-pms  
+**Target Commit Hash:** 0934c35900cc826b59b4b4f635d135a4b91bf959
 
 ## 1. Problem Definition
 Autonomous wealth management across heterogeneous accounts requires continuous portfolio adaptation under shifting market regimes, client cashflows, and mandate updates without violating suitability or regulatory limits. Over two years (504 trading days) across 50 accounts, unconstrained optimization or faulty multi-agent coordination causes concentration breaches, unsuitable credit/equity exposure, double-allocated liquidity, and rounding-induced NAV errors. The core challenge is decoupling fallible advisory intelligence from an unbreakable deterministic compliance and settlement boundary.
