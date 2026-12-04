@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools==65.5.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-autonomous-pms"
+version = "1.0.0"
+description = "Autonomous Multi-Agent Portfolio Management System with Deterministic Pre-Trade Compliance Kernel"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==2.4.4",
+    "scipy==1.17.1",
+    "pydantic==2.12.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.5",
+]
+
+[project.scripts]
+yubi-pms = "src.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
